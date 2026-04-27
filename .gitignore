@@ -1,0 +1,39 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+*.app
+a.out
+my_app
+my_test_runner
+
+# CMake build directories and files
+build/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+compile_commands.json
+
+# Profiling and Debugging artifacts
+gmon.out
+core
+vgcore.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE and Editor folders (VS Code, CLion, Visual Studio, etc.)
+.vscode/
+.idea/
+*.suo
+*.sln
+*.user
